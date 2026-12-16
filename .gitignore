@@ -1,0 +1,10 @@
+# Local workspace metadata
+.freebuff/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.log
+
+# Local download package
+heat-on-the-move.zip
