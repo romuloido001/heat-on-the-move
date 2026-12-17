@@ -16,7 +16,7 @@
      ------------------------------------------------------------------------ */
 
   const CONFIG = {
-    // Example: "https://script.google.com/macros/s/AKfycb.../exec"
+    // Example: "https://script.google.com/macros/s/AKfycbzgDq8c6iUEjkmVcxWSPj5Vx-X8yxLa3B9HSWB3en_NF3mFk08YmuEdFEsAbK0YozgomQ/exec"
     sheetsEndpoint: ""
   };
 
