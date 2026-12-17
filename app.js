@@ -17,7 +17,7 @@
 
   const CONFIG = {
     // Example: "https://script.google.com/macros/s/AKfycbzgDq8c6iUEjkmVcxWSPj5Vx-X8yxLa3B9HSWB3en_NF3mFk08YmuEdFEsAbK0YozgomQ/exec"
-    sheetsEndpoint: ""
+    sheetsEndpoint: "https://script.google.com/macros/s/AKfycbzgDq8c6iUEjkmVcxWSPj5Vx-X8yxLa3B9HSWB3en_NF3mFk08YmuEdFEsAbK0YozgomQ/exec"
   };
 
   const STORAGE_KEY = "heat-on-the-move-v1";
